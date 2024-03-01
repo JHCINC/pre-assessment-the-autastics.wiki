@@ -1,6 +1,6 @@
 Welcome to the pre-assessment-the-autastics wiki!
 
-we will be making a tic tac toe game using https://www.askpython.com/python/examples/tic-tac-toe-using-python as uor guide/tutorial 
+we will be making a tic tac toe game using https://www.askpython.com/python/examples/tic-tac-toe-using-python as our guide/tutorial 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 our first steps will be the skeleton 
